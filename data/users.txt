@@ -1,0 +1,10 @@
+USR-101|admin|admin123|Nihal Jayasinghe|nihal.manager@grandhorizon.com|+94-771234567|Colombo 03, Sri Lanka|ADMIN|ACTIVE|1200|Executive Management
+USR-102|staff_frontdesk|staff123|Nimal Silva|nimal.s@grandhorizon.com|+94-772345678|Galle Road, Colombo 03|STAFF|ACTIVE|500|Front Desk Operations
+USR-103|john_doe|guest123|Kasun Perera|kasun.perera@email.com|+94-773456789|42 Peradeniya Road, Kandy|GUEST|ACTIVE|450|PASSPORT-LK-N7891234
+USR-104|dilshan_f|guest123|Dilshan Fernando|dilshan.f@email.com|+94-774567890|18 Beach Road, Mount Lavinia|GUEST|ACTIVE|850|NIC-198811409211
+USR-105|chamari_a|guest123|Chamari Atapattu|chamari.a@email.com|+94-775678901|56 Flower Road, Kurunegala|GUEST|ACTIVE|900|NIC-199055801234
+USR-106|anura_b|guest123|Anura Bandara|anura.b@email.com|+94-776789012|24 Lake Road, Nuwara Eliya|GUEST|ACTIVE|120|NIC-198533107890
+USR-107|sanduni_w|guest123|Sanduni Wickramasinghe|sanduni.w@email.com|+94-777890123|15 Kandy Road, Malabe|GUEST|ACTIVE|320|NIC-199577203456
+USR-108|kamal_perera|guest123|Kamal Perera|kamal.p@email.com|+94-778901234|78 Beach Road, Negombo|GUEST|ACTIVE|80|NIC-199245601V
+USR-50149|janith_b|Janith2002|Janith Buddika|janithbuddika2002@gmail.com|+9477 1234567|Colombo, Sri Lanka|ADMIN|ACTIVE|500|Admin
+USR-50150|chandeepa_i|Chandu99|Chandeepa Isuranga|chandeepaisuranga99@gmail.com|+94 78 533 4898|Colombo, Sri Lanka|GUEST|ACTIVE|100|991402358V

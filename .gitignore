@@ -1,0 +1,17 @@
+# Compiled Class files
+target/
+*.class
+*.tmp
+data/*.tmp
+data/test_*.txt
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files (IntelliJ IDEA workspace specific)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iws

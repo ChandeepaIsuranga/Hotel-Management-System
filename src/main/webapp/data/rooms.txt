@@ -1,0 +1,9 @@
+101|STANDARD|18500.00|2|Queen Bed|false|false|true|Elegant standard room overlooking tranquil tropical garden courtyard in Colombo.|hasWorkDesk=true
+102|STANDARD|18500.00|2|Twin Beds|false|false|false|Modern twin-bed standard room ideal for business colleagues or family travelers.|hasWorkDesk=true
+103|STANDARD|21000.00|3|Triple Single|true|false|true|Spacious standard family room with private courtyard balcony and desk.|hasWorkDesk=true
+201|DELUXE|35000.00|2|King Bed|true|true|false|Luxury oceanfront deluxe room with panoramic Indian Ocean balcony and mini-bar.|miniBar=true;breakfast=true
+202|DELUXE|38000.00|3|King + Daybed|true|true|true|Premium sunset ocean-view deluxe room with marble ensuite bathroom and complimentary buffet breakfast.|miniBar=true;breakfast=true
+203|DELUXE|32000.00|2|King Bed|true|false|true|Deluxe tropical garden and pool view retreat with custom Ceylon tea station.|miniBar=true;breakfast=true
+301|SUITE|75000.00|4|Presidential King|true|true|true|Grand Presidential Suite featuring master bedroom, living lounge, heated private jacuzzi and 24/7 dedicated butler service.|sqft=1100;jacuzzi=true;butler=true
+302|SUITE|65000.00|4|King + Queen Sofa|true|true|true|Executive Penthouse Suite with oceanfront sun terrace, private dining area, and personal butler.|sqft=900;jacuzzi=true;butler=true
+108|DELUXE|18300.00|3|qeen Bed|true|true|true|gffcgcgfg|miniBar=true;breakfast=true

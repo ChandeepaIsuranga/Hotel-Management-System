@@ -1,0 +1,5 @@
+RES-1001|john_doe|201|2026-11-10|2026-11-14|2|CONFIRMED|133000.00|Late evening check-in requested (approx. 9:00 PM)|2026-11-01
+RES-1002|chamari_a|301|2026-11-15|2026-11-18|3|CONFIRMED|213750.00|Anniversary arrangement with fresh tropical orchids and Ceylon king coconut welcome|2026-11-02
+RES-1003|kamal_perera|101|2026-10-20|2026-10-23|1|CHECKED_OUT|55500.00|Quiet upper floor room requested|2026-10-15
+RES-1004|dilshan_f|202|2026-11-05|2026-11-09|2|CHECKED_IN|144400.00|Bandaranaike International Airport (CMB) shuttle transfer arranged|2026-10-28
+RES-1005|dilshan_f|102|2026-11-11|2026-11-13|2|CONFIRMED|34595.00|None|2026-11-09
